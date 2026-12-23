@@ -1,0 +1,4 @@
+json-mock-hacker-rank:
+  baseUrl: https://jsonmock.hackerrank.com
+  articleUsersUri: /api/article_users
+  articlesUri: /api/articles
