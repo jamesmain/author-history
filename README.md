@@ -191,6 +191,12 @@ Package the application:
 mvn clean package
 ```
 
+## AI-Assisted Development
+
+**ChatGPT (OpenAI)** was used as an AI-assisted development tool during this project. It helped support the development process by providing technical guidance, exploring implementation approaches, assisting with problem-solving, and helping refine project documentation.
+
+ChatGPT was used as an aid to development; the project itself remains the work of its author.
+
 ## Notes
 
 - The `author` query parameter is required by the controller.
